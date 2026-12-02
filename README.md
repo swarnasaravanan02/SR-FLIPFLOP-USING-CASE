@@ -1,5 +1,7 @@
 # SR-FLIPFLOP-USING-CASE
-
+## NAME: SWARNA PRIYA S
+## REG.NO:212225040447
+## DATE: 02-12-2026
 **AIM:**
 
 To implement  SR flipflop using verilog and validating their functionality using their functional tables
@@ -38,11 +40,21 @@ The maximum possible groupings of adjacent ones are already shown in the figure.
 
 **PROGRAM**
 
-/* Program for flipflops and verify its truth table in quartus using Verilog programming. Developed by: RegisterNumber:
-*/
+Program for flipflops and verify its truth table in quartus using Verilog programming.
+
+<img width="738" height="402" alt="Screenshot 2025-11-18 211353" src="https://github.com/user-attachments/assets/2ff8aef3-67ee-4483-96e3-673ac04b904c" />
+
+Developed by: HEMAPRIYA P RegisterNumber: 25015164
+
 
 **RTL LOGIC FOR FLIPFLOPS**
 
+<img width="1016" height="577" alt="image" src="https://github.com/user-attachments/assets/2a272c17-6f1c-4145-a438-07c674fd78a4" />
+
 **TIMING DIGRAMS FOR FLIP FLOPS**
 
+<img width="1316" height="323" alt="image" src="https://github.com/user-attachments/assets/75038876-89ad-4575-bec5-b2fec2881166" />
+
 **RESULTS**
+
+Thus the JK flipflop is implemented and verified.
